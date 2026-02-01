@@ -1,4 +1,5 @@
 # 🛡️ WAG ALERT_Mali: Intelligence Artificielle & Sécurité Nationale
+![WAG ALERT Demo](176988325647.png)
 
 ### **Aperçu du Projet**
 [span_3](start_span)WAG ALERT_Mali est une infrastructure mobile géolocalisée conçue pour moderniser la sécurité nationale au Mali en connectant les citoyens aux services d'urgence en temps réel[span_3](end_span). [span_4](start_span)Ce projet utilise l'IA pour optimiser les temps de réponse et garantir l'intégrité des données[span_4](end_span).
